@@ -20,6 +20,7 @@ section {
   grid-template-columns: 1fr 4fr 4fr;
   grid-template-rows: auto;
   gap: 10px;
+  font-size: 30px;
 }
 
 section img {
@@ -43,6 +44,7 @@ h1, h2 {
 p, a {
   padding: 0 20px; 
   color: var(--text);
+  font-size: 20px;
 }
 
 body {

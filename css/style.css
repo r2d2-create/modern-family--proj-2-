@@ -11,26 +11,7 @@
 
 @import url('https://fonts.googleapis.com/css2?family=GFS+Didot&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
-/* PHIL, CLAIRE, GLORIA, HALEY */
-
-section {
-  flex-grow: 1;
-  background-color: var(--accents);
-  display: grid;
-  grid-template-columns: 1fr 4fr 4fr;
-  grid-template-rows: auto;
-  gap: 10px;
-}
-
-section img {
-  width: 100%;
-}
-
-section p {
-  background-color: var(--bkg);
-}
-
-/* INDEX.HTML */ 
+/* INDEX.HTML */
 
 h1, h2 {
   padding: 0 20px;

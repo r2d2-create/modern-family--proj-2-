@@ -46,21 +46,21 @@ section h1 {
   text-align: center;
   color: var(--accents);
   font-family: "GFS Didot", serif;
-  font-size: 75px;
+  font-size: 50px;
 }
 
 section h2 {
   text-align: center;
   color: var(--accents);
   font-family: "GFS Didot", serif;
-  font-size: 50px;
+  font-size: 40px;
 }
 
 section p {
   color: var(--light);
   font-family: "Inter", sans-serif;
   font-size: 20px;
-  margin: 25px auto 0;
+  margin: auto;
 }
 
 figure {

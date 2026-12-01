@@ -46,20 +46,20 @@ section h1 {
   text-align: center;
   color: var(--accents);
   font-family: "GFS Didot", serif;
-  font-size: 100px;
+  font-size: 75px;
 }
 
 section h2 {
   text-align: center;
   color: var(--accents);
   font-family: "GFS Didot", serif;
-  font-size: 75px;
+  font-size: 50px;
 }
 
 section p {
   color: var(--light);
   font-family: "Inter", sans-serif;
-  font-size: 30px;
+  font-size: 20px;
   margin: 25px auto 0;
 }
 
@@ -80,7 +80,7 @@ figure img {
 figure figcaption {
   color: var(--dark);
   margin: auto;
-  font-size: 20px;
+  font-size: 25px;
 }
 
 /* INDEX.HTML */ 
@@ -151,40 +151,40 @@ a:hover {
 }
 
 .characters {
-    display: inline-block; /* so "Characters" sits to the left on the same line right next to "Home" */
+  display: inline-block; /* so "Characters" sits to the left on the same line right next to "Home" */
+  position: relative;
 }
 
 .characters p {
-    color: var(--accents);
-    padding: 7px 20px;
-    border: none;
-    cursor: pointer;
+  color: var(--accents);
+  padding: 7px 20px;
+  border: none;
+  cursor: pointer;
 }
 
 .characters a {
-    display: block;
-    color: var(--dark);
-    text-decoration: none; /* so "Characters" isn't underlined by default */
-    padding: 7px 20px;
+  display: block;
+  color: var(--dark);
+  text-decoration: none; /* so "Characters" isn't underlined by default */
+  padding: 7px 20px;
 }
 
 .characters .content {
-    display: none; /* hides dropdown contents by default */
-    position: absolute; /* so the dropdown content sits directly below the "Characters" container */
-    background-color: var(--light);
-    min-width: 113.5px; /* controls width of the dropdown container, I made it 113.5px to align with the width of the "Characters" container (which I listed as p)*/
+  display: none; /* hides dropdown contents by default */
+  position: absolute; /* so the dropdown content sits directly below the "Characters" container */
+  background-color: var(--light);
 }
 
 .characters:hover .content {
-    display: block; /* gives each piece of dropdown content its own line and vertically stacks each one on top of the other */
+  display: block; /* gives each piece of dropdown content its own line and vertically stacks each one on top of the other */
 }
 
 .characters:hover p {
-    background-color: var(--bkg); /* so the background color turns blue once you hover over the "Characters" container AND/OR explore the dropdown*/
+  background-color: var(--bkg); /* so the background color turns blue once you hover over the "Characters" container AND/OR explore the dropdown*/
 }
 
 .characters a:hover {
-    background-color: var(--bkg); /* so the background color turns blue once you hover over each dropdown option */
+  background-color: var(--bkg); /* so the background color turns blue once you hover over each dropdown option */
 }
 
 /* MEDIA QUERIES */

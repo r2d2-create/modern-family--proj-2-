@@ -1,5 +1,5 @@
 :root{
-  --text: #0E0F0C;
+  --dark: #0E0F0C;
   --accents: #F05722;
   --bkg: #AAC6D2;
   --light: #F2F2F2;
@@ -15,10 +15,19 @@
 
 section {
   flex-grow: 1;
-  background-color: var(--accents);
+  background-color: var(--light);
   display: flex;
   flex-direction: column;
   gap: 10px;
+}
+
+section h1, h2 {
+  text-align: center;
+  color: var(--accents);
+}
+
+section p {
+  color: var(--accents);
 }
 
 figure {
@@ -33,7 +42,7 @@ figure img {
 }
 
 figure figcaption {
-  color: var(--accents);
+  color: var(--dark);
 }
 
 /* INDEX.HTML */ 
@@ -43,19 +52,19 @@ h1, h2 {
   font-family: "GFS Didot", serif;
   font-weight: 400;
   font-style: normal;
-  color: var(--text);
+  color: var(--dark);
 }
 
 p, a {
   padding: 0 20px; 
-  color: var(--text);
+  color: var(--dark);
 }
 
 body {
   font-family: "Inter", sans-serif;
   font-optical-sizing: auto;
   font-style: normal;
-  min-height: 50vh;
+  min-height: 100vh;
   display: flex;
   flex-direction: column;
 }
@@ -117,7 +126,7 @@ a:hover {
 
 .characters a {
     display: block;
-    color: var(--text);
+    color: var(--dark);
     text-decoration: none; /* so "Characters" isn't underlined by default */
     padding: 7px 15px;
 }

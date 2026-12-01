@@ -51,7 +51,7 @@ figure {
   max-width: 550px;
   background-color: var(--bkg);
   border: solid var(--bkg) 12px;
-  margin: 0; 
+  margin: auto; 
 }
 
 figure img {

@@ -17,6 +17,21 @@ header {
   background-color: var(--light);
 }
 
+/* FOOTER */
+
+footer {
+  font-size: 20px;
+  background-color: var(--light);
+}
+
+/* CONTACT PAGE */
+
+.contact {
+    text-align: center;
+    display: block;
+    padding: 7px 20px;
+}
+
 /* PHIL, CLAIRE, GLORIA, HALEY */
 
 section {
@@ -66,13 +81,6 @@ figure figcaption {
   color: var(--dark);
   margin: auto;
   font-size: 20px;
-}
-
-/* FOOTER */
-
-footer {
-  font-size: 20px;
-  background-color: var(--light);
 }
 
 /* INDEX.HTML */ 
@@ -177,14 +185,6 @@ a:hover {
 
 .characters a:hover {
     background-color: var(--bkg); /* so the background color turns blue once you hover over each dropdown option */
-}
-
-/* CONTACT PAGE */
-
-.contact {
-    text-align: center;
-    display: block;
-    padding: 7px 15px;
 }
 
 /* MEDIA QUERIES */

@@ -172,6 +172,8 @@ a:hover {
 .characters .content {
   display: none; /* hides dropdown contents by default */
   position: absolute; /* so the dropdown content sits directly below the "Characters" container */
+  left: 0;
+  width: 100%;
   background-color: var(--light);
 }
 

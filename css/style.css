@@ -17,6 +17,7 @@ section {
   flex-grow: 1;
   background-color: var(--accents);
   display: flex;
+  flex-direction: column;
   gap: 10px;
 }
 

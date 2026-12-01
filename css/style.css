@@ -11,7 +11,31 @@
 
 @import url('https://fonts.googleapis.com/css2?family=GFS+Didot&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
 
-/* INDEX.HTML */
+/* PHIL, CLAIRE, GLORIA, HALEY */
+
+section {
+  flex-grow: 1;
+  background-color: var(--accents);
+  display: flex;
+  gap: 10px;
+}
+
+figure {
+  max-width: 33.3333em;
+  background-color: var(--bkg);
+  border: solid var(--bkg) 0.3333em;
+  margin: auto; /* centers the element (the image) */
+}
+
+figure img {
+  max-inline-size: 100%; /* ensures image doesn't go beyond its max given size AND helps shrink it as I shrink the preview */
+}
+
+figure figcaption {
+  color: var(--accents);
+}
+
+/* INDEX.HTML */ 
 
 h1, h2 {
   padding: 0 20px;
@@ -92,8 +116,8 @@ a:hover {
 
 .characters a {
     display: block;
-    color: black;
-    text-decoration: none; /* so "Characters" isn't underlined by default" */
+    color: var(--text);
+    text-decoration: none; /* so "Characters" isn't underlined by default */
     padding: 7px 15px;
 }
 
@@ -105,16 +129,26 @@ a:hover {
 }
 
 .characters:hover .content {
-    display: block; /* upon hovering, gives each piece of dropdown content its own line and vertically stacks each one on top of the other */
+    display: block; /* gives each piece of dropdown content its own line and vertically stacks each one on top of the other */
 }
 
 .characters:hover p {
-    background-color: var(--bkg); /*so the background color turns blue once you hover over the "Characters" container AND/OR explore the dropdown*/
+    background-color: var(--bkg); /* so the background color turns blue once you hover over the "Characters" container AND/OR explore the dropdown*/
 }
 
 .characters a:hover {
-    background-color: var(--bkg); /*so the background color turns blue once you hover over each dropdown option */
+    background-color: var(--bkg); /* so the background color turns blue once you hover over each dropdown option */
 }
+
+/* CONTACT PAGE */
+
+.contact {
+    text-align: center;
+    display: block;
+    padding: 7px 15px;
+}
+
+/* MEDIA QUERIES */
 
 @media (max-width: 375px) {
   .home {

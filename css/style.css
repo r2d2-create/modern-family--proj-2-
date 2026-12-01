@@ -15,7 +15,7 @@
 
 section {
   flex-grow: 1;
-  background-color: var(--light);
+  background-color: var(--dark);
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -24,16 +24,19 @@ section {
 section h1, h2 {
   text-align: center;
   color: var(--accents);
+  font-family: "GFS Didot", serif;
 }
 
 section p {
-  color: var(--accents);
+  color: var(--light);
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
 }
 
 figure {
-  max-width: 33.3333em;
+  max-width: 550px;
   background-color: var(--bkg);
-  border: solid var(--bkg) 0.3333em;
+  border: solid var(--bkg) 12px;
   margin: auto; /* centers the element (the image) */
 }
 
@@ -62,8 +65,7 @@ p, a {
 
 body {
   font-family: "Inter", sans-serif;
-  font-optical-sizing: auto;
-  font-style: normal;
+  font-size: 15px;
   min-height: 100vh;
   display: flex;
   flex-direction: column;

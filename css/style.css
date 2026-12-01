@@ -27,9 +27,13 @@ footer {
 /* CONTACT PAGE */
 
 .contact {
-    text-align: center;
-    display: block;
-    padding: 7px 20px;
+  text-align: center;
+  display: block;
+  padding: 7px 20px;
+}
+
+.contact h2 {
+  color: var(--light);
 }
 
 /* PHIL, CLAIRE, GLORIA, HALEY */
@@ -60,7 +64,7 @@ section p {
   color: var(--light);
   font-family: "Inter", sans-serif;
   font-size: 20px;
-  margin: auto;
+  margin: 0 auto;
 }
 
 figure {

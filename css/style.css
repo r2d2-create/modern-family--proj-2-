@@ -141,7 +141,7 @@ a:hover {
 
 .characters p {
     color: var(--accents);
-    padding: 7px 15px;
+    padding: 7px 20px;
     border: none;
     cursor: pointer;
 }
@@ -150,7 +150,7 @@ a:hover {
     display: block;
     color: var(--dark);
     text-decoration: none; /* so "Characters" isn't underlined by default */
-    padding: 7px 15px;
+    padding: 7px 20px;
 }
 
 .characters .content {

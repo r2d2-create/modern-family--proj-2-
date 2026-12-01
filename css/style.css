@@ -44,14 +44,16 @@ section h2 {
 section p {
   color: var(--light);
   font-family: "Inter", sans-serif;
-  font-size: 12px;
+  font-size: 20px;
+  margin: 25px auto 0;
 }
 
 figure {
-  max-width: 550px;
+  width: fit-content;
+  max-width: 530px;
   background-color: var(--bkg);
   border: solid var(--bkg) 12px;
-  margin: auto; 
+  margin: 0 auto; 
 }
 
 figure img {

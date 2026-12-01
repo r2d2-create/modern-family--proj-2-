@@ -27,10 +27,18 @@ section {
   gap: 10px;
 }
 
-section h1, h2 {
+section h1 {
   text-align: center;
   color: var(--accents);
   font-family: "GFS Didot", serif;
+  font-size: 50px;
+}
+
+section h2 {
+  text-align: center;
+  color: var(--accents);
+  font-family: "GFS Didot", serif;
+  font-size: 30px;
 }
 
 section p {
@@ -43,10 +51,12 @@ figure {
   max-width: 550px;
   background-color: var(--bkg);
   border: solid var(--bkg) 12px;
-  margin: auto; /* centers the element (the image) */
+  margin: 0; 
 }
 
 figure img {
+  display: block;
+  margin: 0 auto;
   max-inline-size: 100%; /* ensures image doesn't go beyond its max given size AND helps shrink it as I shrink the preview */
 }
 

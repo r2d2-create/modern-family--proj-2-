@@ -31,20 +31,20 @@ section h1 {
   text-align: center;
   color: var(--accents);
   font-family: "GFS Didot", serif;
-  font-size: 50px;
+  font-size: 100px;
 }
 
 section h2 {
   text-align: center;
   color: var(--accents);
   font-family: "GFS Didot", serif;
-  font-size: 30px;
+  font-size: 75px;
 }
 
 section p {
   color: var(--light);
   font-family: "Inter", sans-serif;
-  font-size: 20px;
+  font-size: 30px;
   margin: 25px auto 0;
 }
 
@@ -64,6 +64,8 @@ figure img {
 
 figure figcaption {
   color: var(--dark);
+  margin: auto;
+  font-size: 20px;
 }
 
 /* INDEX.HTML */ 
